@@ -84,19 +84,7 @@ The approach is simple with Single Responsibility principal.
 2 DATE 13 Dec 2003		
 
 
-                             gedcom
-	                        |
-			        |
-			        |
-                             @10001@   
-                           /    |     \
-		         /      |       \
-		       /        |         \
-NAME------SEX-------BIRT-------OCCU-------FAMC-------FAMS-------NOTE-------CHAN				  |	            /\				                             |	
-|                  /  \			           	                     |
-|                 /    \						             |
-|                /      \						     |
-PLACE	      DATE     PLACE		                                    DATE            
+    ![](http://postimg.org/image/m040lbgr5/)  
                                                             
                                                    	                    
   
