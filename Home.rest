@@ -81,13 +81,8 @@ The approach is simple with Single Responsibility principal.
 1 FAMS @F0001@
 1 NOTE @N0002@
 1 CHAN
-2 DATE 13 Dec 2003		
-
-
-    ![](http://postimg.org/image/m040lbgr5/)  
-                                                            
+2 DATE 13 Dec 2003		                                                       
                                                    	                    
-  
 3. In final and third stage an xml is created using EntityTree.  
 
 Assumptions - 
